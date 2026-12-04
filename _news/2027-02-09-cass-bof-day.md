@@ -10,6 +10,10 @@ CASS BoF Days provides opportunities to bring communities together for Birds-of-
 
 {% assign entries = site.events | where: "venue", "2027 CASS BoF Days" %}
 
+{% comment %}
+  Before BoF Days, use `show_time=true` and `show_registration=true`.
+  After BoF Days change both to `false`
+{% endcomment %}
 <div class="entries-list">
   {% include ev-documents-collection.html entries=entries sort_by="startdate" sort_order="forward" type="list" show_time=true show_registration=true %}
 </div>

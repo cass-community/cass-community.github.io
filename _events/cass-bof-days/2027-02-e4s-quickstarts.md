@@ -16,7 +16,7 @@ venue: "2027 CASS BoF Days"
 activities:
   - "PESO"
 #
-registration-url: 
+registration-url: https://us06web.zoom.us/meeting/register/K5DNopt3QA-hWngK7qOoow
 # Zoom host: Mike Heroux
 #
 moderators:

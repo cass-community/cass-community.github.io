@@ -17,7 +17,7 @@ activities:
   - "FASTMath"
   - "PESO"
 #
-registration-url: 
+registration-url: https://us06web.zoom.us/meeting/register/Wlq4DjYMSFm80mdfb7lAWw
 # Zoom host: Mike Heroux
 #
 presenters:

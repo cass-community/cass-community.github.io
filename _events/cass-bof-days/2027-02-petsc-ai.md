@@ -16,7 +16,7 @@ venue: "2027 CASS BoF Days"
 activities:
   - "FASTMath"
 #
-registration-url: 
+registration-url: https://argonne.zoomgov.com/meeting/register/hVkgmtnNTi6jwP28ZpViQA
 # Zoom host: Lois McInnes
 #
 presenters:

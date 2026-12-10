@@ -30,6 +30,10 @@ presenters:
     affiliation: Lawrence Livermore National Laboratory
   - name: Slaven Peles
     affiliation: Oak Ridge National Laboratory
+  - name: Danilo Tomasoni
+    affiliation: Fondazione The Microsoft Research - University of Trento Centre for Computational and Systems Biology (COSBI)
+  - name: Raymond Spiteri
+    affiliation: University of Saskatchewan
 #
 organizers:
   - name: Carol Woodward

@@ -1,5 +1,7 @@
 ---
 name: Software Ecosystem
+# The Working Groups list links the title to the WG's own site; the charter page stays at its permalink.
+link: https://cass.community/wg-ecosystem/
 #
 #   description: A short description of your working group.  The `description` is always shown immediately 
 #   after the `name` and they should be considered together as, in effect, constructing a sentence-length 
